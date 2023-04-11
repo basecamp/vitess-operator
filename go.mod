@@ -3,26 +3,26 @@ module planetscale.dev/vitess-operator
 go 1.13
 
 require (
+	github.com/Azure/go-autorest/autorest v0.10.0 // indirect
 	github.com/ahmetb/gen-crd-api-reference-docs v0.1.5-0.20190629210212-52e137b8d003
-	github.com/klauspost/compress v1.7.5 // indirect
-	github.com/klauspost/cpuid v1.2.1 // indirect
+	github.com/codahale/hdrhistogram v0.0.0-20161010025455-3a0bb77429bd // indirect
+	github.com/hashicorp/go-msgpack v0.5.5 // indirect
 	github.com/operator-framework/operator-sdk v0.16.0
-	github.com/prometheus/client_golang v1.4.1
-	github.com/sirupsen/logrus v1.4.2
+	github.com/prometheus/client_golang v1.14.0
+	github.com/sirupsen/logrus v1.9.0
 	github.com/spf13/pflag v1.0.5
-	github.com/stretchr/testify v1.4.0
-	gopkg.in/yaml.v2 v2.2.8
-	k8s.io/api v0.0.0
-	k8s.io/apimachinery v0.17.3
+	github.com/stretchr/testify v1.8.1
+	gopkg.in/yaml.v2 v2.4.0
+	k8s.io/api v0.26.1
+	k8s.io/apimachinery v0.26.1
 	k8s.io/client-go v12.0.0+incompatible
 	k8s.io/klog v1.0.0
-	k8s.io/kube-openapi v0.0.0-20191107075043-30be4d16710a // indirect
 	k8s.io/kubernetes v1.16.2
-	k8s.io/utils v0.0.0-20191010214722-8d271d903fe4
+	k8s.io/utils v0.0.0-20230115233650-391b47cb4029
 	sigs.k8s.io/controller-runtime v0.4.0
 	sigs.k8s.io/controller-tools v0.2.4
-	sigs.k8s.io/yaml v1.1.0
-	vitess.io/vitess v0.0.0-20200728124225-a3a52322d4d2
+	sigs.k8s.io/yaml v1.3.0
+	vitess.io/vitess v0.16.1
 )
 
 // ****************************
